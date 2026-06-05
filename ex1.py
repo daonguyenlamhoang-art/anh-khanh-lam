@@ -1,0 +1,32 @@
+name = input("Nhập tên bệnh nhân: ")
+gender = input("Nhập giới tính: ")
+birth_year = int(input("Nhập năm sinh: "))
+phone = input("Nhập số điện thoại: ")
+email = input("Nhập email: ")
+symptom = input("Nhập triệu chứng ban đầu: ")
+exam_fee = float(input("Nhập chi phí khám: "))
+patient_id = "BN" + str(birth_year) + phone[-3:]
+
+print("\n===== KIỂM TRA KIỂU DỮ LIỆU =====")
+print("Tên:", type(name))
+print("Giới tính:", type(gender))
+print("Năm sinh:", type(birth_year))
+print("Số điện thoại:", type(phone))
+print("Email:", type(email))
+print("Triệu chứng:", type(symptom))
+print("Chi phí khám:", type(exam_fee))
+
+print("\n==============================")
+print("       THẺ BỆNH NHÂN")
+print("==============================")
+
+print("Mã bệnh nhân:", patient_id)
+print("Tên bệnh nhân:", name)
+print("Giới tính:", gender)
+print("Năm sinh:", birth_year)
+print("Số điện thoại:", phone)
+print("Email:", email)
+print("Triệu chứng:", symptom)
+print("Chi phí khám:", exam_fee)
+
+print("==============================")
